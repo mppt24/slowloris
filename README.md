@@ -1,5 +1,7 @@
 # slowloris.py - Simple slowloris in Python
 
+[Arquivo visual e proveniência histórica](docs/arquivo-visual.md)
+
 ## What is Slowloris?
 Slowloris is basically an HTTP Denial of Service attack that affects threaded servers. It works like this:
 
