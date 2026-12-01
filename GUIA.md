@@ -1,5 +1,7 @@
 # Guia de Slowloris
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Proveniência do fork.
 
 Nota histórica sobre o fork da reimplementação em Python.
